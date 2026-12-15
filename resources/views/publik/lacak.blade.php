@@ -95,6 +95,11 @@
                     <div class="baris"><span>Varian</span><strong>{{ $pesanan->varian->jenis_label }}</strong></div>
                     <div class="baris"><span>Jumlah</span><strong>{{ rtrim(rtrim(number_format($pesanan->jumlah_kg, 2, ',', '.'), '0'), ',') }} kg</strong></div>
                     <div class="baris"><span>Total</span><strong>Rp {{ number_format($pesanan->total, 0, ',', '.') }}</strong></div>
+                    <div class="baris">
+                        <span>Catatan Pesanan</span>
+                        <strong>{{ $pesanan->catatan ?? '-' }}</strong>
+                    </div>
+
                 </div>
                 <div>
                     <h3 style="color:var(--hijau-tua);margin-bottom:6px">Rincian Pembayaran</h3>
